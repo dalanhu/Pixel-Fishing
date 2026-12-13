@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>星露谷钓鱼 · dalanhu 的游戏作品集</title>
+<link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box}
+body{margin:auto;padding:0 5vw;color:#fcf1d1;background:#0d232b;font:16px/1.8 "Microsoft YaHei",sans-serif;max-width:1400px}
+header,footer,nav{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+header{padding:22px 0;border-bottom:1px solid #41615e}
+b{letter-spacing:2px}a{color:#abe3cf;text-underline-offset:5px}a:hover{color:#ffcf80}
+header a{text-decoration:none}
+header img{vertical-align:middle;image-rendering:pixelated;margin-right:12px}
+main{display:grid;grid-template-columns:4fr 6fr;gap:5%;align-items:center;padding:6vw 0}
+h1{font-size:clamp(44px,5vw,78px);letter-spacing:1px;margin:14px 0;line-height:1.25}
+h2{margin:14px 0 4px;font-size:21px}
+p{color:#c1d9d3;margin:8px 0 20px}
+small{color:#ffce80;letter-spacing:2px;font-weight:bold}
+video{width:100%;display:block;outline:3px solid #62807a;box-shadow:10px 10px #071a20;aspect-ratio:16/9;background:#061d22}
+figure{margin:0}figcaption{margin-top:14px;font-size:14px;color:#a3c8c3}
+.action{display:inline-block;padding:10px 20px;margin:8px 10px 6px 0;font-weight:bold;text-decoration:none;border:2px solid #83b4a6;box-shadow:0 4px #06181c}
+.play{background:#ffcd7b;color:#193137;border-color:#ffe5a7;box-shadow:0 4px #ad743c}
+.action:hover{background:#fff1be;color:#10282c}
+section{display:grid;grid-template-columns:repeat(3,1fr);gap:3%;padding:36px 0 24px;border-top:1px solid #41615e}
+article img{width:100%;aspect-ratio:16/9;object-fit:contain;image-rendering:pixelated;background:#132e36}
+footer{border-top:1px solid #41615e;padding:28px 0;color:#a3c8c3;font-size:14px}
+@media(max-width:850px){main,section{display:block}figure{margin-top:30px}article{margin:0 auto 28px;max-width:560px}header{font-size:14px}nav{gap:12px}}
+</style>
+<header><b><img width="36" src="icon.png" alt="">dalanhu ／ 游戏开发作品集</b><nav><a href="#demo">实机视频</a><a href="#design">玩法设计</a><a href="https://github.com/dalanhu/Pixel-Fishing">GitHub ↗</a></nav></header>
+<main><div><small>GODOT 4　 /　GDSCRIPT　 ·　V1.4.0</small>
+<h1>星露谷钓鱼</h1>
+<p>黄昏去松影溪，夜雨里守候月光鲤。收好鱼线，带着今天的渔获回村，给自己的码头添一盏灯。</p>
+<a class="action play" href="play/">▶　在线试玩</a><a class="action" href="#windows" id="windows">下载 Windows 版 ↓</a>
+<p style="font-size:14px;margin-top:18px">点击或按空格抛竿，浮漂剧烈摆动时收竿。<br>遇到稀有鱼，按住收线，张力过高时松开。<br>网页首次加载约 18 MB，建议横屏，存档与电脑版独立。</p></div>
+<figure id="demo"><video controls playsinline preload="none" poster="cover.png" src="demo.mp4"></video><figcaption>01:16　 ·　 一场夜雨，最后一尾鱼　 /　 <a href="demo.mp4">直接看视频</a></figcaption></figure></main>
+<section id="design">
+<article><img src="bait-shop.png" alt="鱼饵概率预览"><h2>01　看天选饵</h2><p>三个钓点，十二种鱼。抛竿时锁定天气、时段和装备。六种挣扎节奏，让每次收线都有取舍。</p></article>
+<article><img src="village-board.png" alt="渔村委托"><h2>02　替村民跑一趟</h2><p>三位村民各有自己的故事。委托不限时，同一尾鱼也能满足多位村民的需要。</p></article>
+<article><img src="aquarium.gif" alt="游动的水族箱"><h2>03　让渔获留下来</h2><p>把图鉴里的鱼放进水族箱，用金币扩建码头。每种鱼的体长与重量各自保留最佳纪录。</p></article>
+</section>
+<footer><div>个人开发 · AI 辅助　 /　独立像素钓鱼作品，与《星露谷物语》无官方关联<br>音乐 <a href="https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400037">Carefree · Kevin MacLeod</a>（视频节选混音） · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>　 UI · Kenney</div><a href="qr.png">作品集二维码 ↗</a></footer>
+<script src="download.js"></script></html>

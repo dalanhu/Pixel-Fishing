@@ -1,0 +1,277 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/achievement_page.gd" id="1_page"]
+
+[node name="Achievements" type="Control"]
+offset_left = 0
+offset_top = 0
+offset_right = 320
+offset_bottom = 180
+mouse_filter = 2
+script = ExtResource("1_page")
+
+[node name="TitleButton" type="Button" parent="."]
+offset_left = 183
+offset_top = 20
+offset_right = 244
+offset_bottom = 37
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 10
+text = "称号"
+
+[node name="List" type="Control" parent="."]
+offset_left = 0
+offset_top = 0
+offset_right = 320
+offset_bottom = 180
+mouse_filter = 2
+
+[node name="Advice" type="Button" parent="List"]
+offset_left = 35
+offset_top = 39
+offset_right = 285
+offset_bottom = 54
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 10
+flat = true
+theme_override_colors/font_color = Color(1, 0.87, 0.55, 1)
+theme_override_colors/font_disabled_color = Color(1, 0.87, 0.55, 1)
+
+[node name="PrevCategory" type="Button" parent="List"]
+offset_left = 35
+offset_top = 55
+offset_right = 56
+offset_bottom = 71
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 10
+text = "<"
+
+[node name="Category" type="Label" parent="List"]
+offset_left = 56
+offset_top = 55
+offset_right = 136
+offset_bottom = 71
+mouse_filter = 2
+theme_override_font_sizes/font_size = 10
+vertical_alignment = 1
+horizontal_alignment = 1
+
+[node name="NextCategory" type="Button" parent="List"]
+offset_left = 136
+offset_top = 55
+offset_right = 157
+offset_bottom = 71
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 10
+text = ">"
+
+[node name="PrevPage" type="Button" parent="List"]
+offset_left = 173
+offset_top = 55
+offset_right = 210
+offset_bottom = 71
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 10
+text = "上页"
+
+[node name="Page" type="Label" parent="List"]
+offset_left = 210
+offset_top = 55
+offset_right = 248
+offset_bottom = 71
+mouse_filter = 2
+theme_override_font_sizes/font_size = 10
+vertical_alignment = 1
+horizontal_alignment = 1
+
+[node name="NextPage" type="Button" parent="List"]
+offset_left = 248
+offset_top = 55
+offset_right = 285
+offset_bottom = 71
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 10
+text = "下页"
+
+[node name="Rows" type="Control" parent="List"]
+offset_left = 35
+offset_top = 73
+offset_right = 285
+offset_bottom = 126
+mouse_filter = 2
+
+[node name="Row1" type="Button" parent="List/Rows"]
+offset_left = 0
+offset_top = 0
+offset_right = 250
+offset_bottom = 17
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 10
+
+[node name="Name" type="Label" parent="List/Rows/Row1"]
+offset_left = 22
+offset_top = 0
+offset_right = 125
+offset_bottom = 16
+mouse_filter = 2
+theme_override_font_sizes/font_size = 10
+vertical_alignment = 1
+
+[node name="Progress" type="Label" parent="List/Rows/Row1"]
+offset_left = 125
+offset_top = 0
+offset_right = 240
+offset_bottom = 16
+mouse_filter = 2
+theme_override_font_sizes/font_size = 10
+vertical_alignment = 1
+horizontal_alignment = 2
+
+[node name="Row2" type="Button" parent="List/Rows"]
+offset_left = 0
+offset_top = 18
+offset_right = 250
+offset_bottom = 35
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 10
+
+[node name="Name" type="Label" parent="List/Rows/Row2"]
+offset_left = 22
+offset_top = 0
+offset_right = 125
+offset_bottom = 16
+mouse_filter = 2
+theme_override_font_sizes/font_size = 10
+vertical_alignment = 1
+
+[node name="Progress" type="Label" parent="List/Rows/Row2"]
+offset_left = 125
+offset_top = 0
+offset_right = 240
+offset_bottom = 16
+mouse_filter = 2
+theme_override_font_sizes/font_size = 10
+vertical_alignment = 1
+horizontal_alignment = 2
+
+[node name="Row3" type="Button" parent="List/Rows"]
+offset_left = 0
+offset_top = 36
+offset_right = 250
+offset_bottom = 53
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 10
+
+[node name="Name" type="Label" parent="List/Rows/Row3"]
+offset_left = 22
+offset_top = 0
+offset_right = 125
+offset_bottom = 16
+mouse_filter = 2
+theme_override_font_sizes/font_size = 10
+vertical_alignment = 1
+
+[node name="Progress" type="Label" parent="List/Rows/Row3"]
+offset_left = 125
+offset_top = 0
+offset_right = 240
+offset_bottom = 16
+mouse_filter = 2
+theme_override_font_sizes/font_size = 10
+vertical_alignment = 1
+horizontal_alignment = 2
+
+[node name="Condition" type="Label" parent="List"]
+offset_left = 36
+offset_top = 128
+offset_right = 284
+offset_bottom = 142
+mouse_filter = 2
+theme_override_font_sizes/font_size = 10
+vertical_alignment = 1
+theme_override_colors/font_color = Color(1, 0.88, 0.6, 1)
+
+[node name="Gap" type="Label" parent="List"]
+offset_left = 36
+offset_top = 143
+offset_right = 230
+offset_bottom = 158
+mouse_filter = 2
+theme_override_font_sizes/font_size = 10
+vertical_alignment = 1
+
+[node name="More" type="Button" parent="List"]
+offset_left = 231
+offset_top = 143
+offset_right = 285
+offset_bottom = 159
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 10
+visible = false
+
+[node name="Titles" type="Control" parent="."]
+offset_left = 0
+offset_top = 0
+offset_right = 320
+offset_bottom = 180
+mouse_filter = 2
+visible = false
+
+[node name="Status" type="Label" parent="Titles"]
+offset_left = 35
+offset_top = 41
+offset_right = 285
+offset_bottom = 57
+mouse_filter = 2
+theme_override_font_sizes/font_size = 10
+vertical_alignment = 1
+horizontal_alignment = 1
+theme_override_colors/font_color = Color(1, 0.88, 0.6, 1)
+
+[node name="Choices" type="Control" parent="Titles"]
+offset_left = 49
+offset_top = 59
+offset_right = 271
+offset_bottom = 137
+mouse_filter = 2
+
+[node name="Choice0" type="Button" parent="Titles/Choices"]
+offset_left = 0
+offset_top = 0
+offset_right = 222
+offset_bottom = 18
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 10
+
+[node name="Choice1" type="Button" parent="Titles/Choices"]
+offset_left = 0
+offset_top = 20
+offset_right = 222
+offset_bottom = 38
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 10
+
+[node name="Choice2" type="Button" parent="Titles/Choices"]
+offset_left = 0
+offset_top = 40
+offset_right = 222
+offset_bottom = 58
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 10
+
+[node name="Choice3" type="Button" parent="Titles/Choices"]
+offset_left = 0
+offset_top = 60
+offset_right = 222
+offset_bottom = 78
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 10
+
+[node name="Confirm" type="Button" parent="Titles"]
+offset_left = 100
+offset_top = 141
+offset_right = 220
+offset_bottom = 159
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 10
+text = "确认佩戴"

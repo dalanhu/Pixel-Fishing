@@ -1,0 +1,201 @@
+[gd_resource type="Theme" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/ui/button.png" id="button"]
+[ext_resource type="Texture2D" path="res://assets/ui/hover.png" id="hover"]
+[ext_resource type="Texture2D" path="res://assets/ui/pressed.png" id="pressed"]
+[ext_resource type="Texture2D" path="res://assets/ui/disabled.png" id="disabled"]
+[ext_resource type="Texture2D" path="res://assets/ui/primary.png" id="primary"]
+[ext_resource type="Texture2D" path="res://assets/ui/primary_hover.png" id="primary_hover"]
+[ext_resource type="Texture2D" path="res://assets/ui/primary_pressed.png" id="primary_pressed"]
+[ext_resource type="Texture2D" path="res://assets/ui/panel.png" id="panel"]
+
+[sub_resource type="StyleBoxTexture" id="Box_button"]
+texture = ExtResource("button")
+texture_margin_left = 6.0
+content_margin_left = 2.0
+texture_margin_top = 6.0
+content_margin_top = 0.0
+texture_margin_right = 6.0
+content_margin_right = 2.0
+texture_margin_bottom = 6.0
+content_margin_bottom = 0.0
+
+[sub_resource type="StyleBoxTexture" id="Box_hover"]
+texture = ExtResource("hover")
+texture_margin_left = 6.0
+content_margin_left = 2.0
+texture_margin_top = 6.0
+content_margin_top = 0.0
+texture_margin_right = 6.0
+content_margin_right = 2.0
+texture_margin_bottom = 6.0
+content_margin_bottom = 0.0
+
+[sub_resource type="StyleBoxTexture" id="Box_pressed"]
+texture = ExtResource("pressed")
+texture_margin_left = 6.0
+content_margin_left = 2.0
+texture_margin_top = 6.0
+content_margin_top = 0.0
+texture_margin_right = 6.0
+content_margin_right = 2.0
+texture_margin_bottom = 6.0
+content_margin_bottom = 0.0
+
+[sub_resource type="StyleBoxTexture" id="Box_disabled"]
+texture = ExtResource("disabled")
+texture_margin_left = 6.0
+content_margin_left = 2.0
+texture_margin_top = 6.0
+content_margin_top = 0.0
+texture_margin_right = 6.0
+content_margin_right = 2.0
+texture_margin_bottom = 6.0
+content_margin_bottom = 0.0
+
+[sub_resource type="StyleBoxTexture" id="Box_primary"]
+texture = ExtResource("primary")
+texture_margin_left = 6.0
+content_margin_left = 2.0
+texture_margin_top = 6.0
+content_margin_top = 0.0
+texture_margin_right = 6.0
+content_margin_right = 2.0
+texture_margin_bottom = 6.0
+content_margin_bottom = 0.0
+
+[sub_resource type="StyleBoxTexture" id="Box_primary_hover"]
+texture = ExtResource("primary_hover")
+texture_margin_left = 6.0
+content_margin_left = 2.0
+texture_margin_top = 6.0
+content_margin_top = 0.0
+texture_margin_right = 6.0
+content_margin_right = 2.0
+texture_margin_bottom = 6.0
+content_margin_bottom = 0.0
+
+[sub_resource type="StyleBoxTexture" id="Box_primary_pressed"]
+texture = ExtResource("primary_pressed")
+texture_margin_left = 6.0
+content_margin_left = 2.0
+texture_margin_top = 6.0
+content_margin_top = 0.0
+texture_margin_right = 6.0
+content_margin_right = 2.0
+texture_margin_bottom = 6.0
+content_margin_bottom = 0.0
+
+[sub_resource type="StyleBoxTexture" id="Box_panel"]
+texture = ExtResource("panel")
+texture_margin_left = 6.0
+content_margin_left = 2.0
+texture_margin_top = 6.0
+content_margin_top = 0.0
+texture_margin_right = 6.0
+content_margin_right = 2.0
+texture_margin_bottom = 6.0
+content_margin_bottom = 0.0
+
+[sub_resource type="StyleBoxFlat" id="Box_track"]
+bg_color = Color(0.13, 0.24, 0.27, 1)
+
+[sub_resource type="StyleBoxFlat" id="Box_fill"]
+bg_color = Color(0.89, 0.70, 0.40, 1)
+
+[sub_resource type="StyleBoxFlat" id="Box_progress"]
+bg_color = Color(0.45, 0.78, 0.68, 1)
+
+[sub_resource type="StyleBoxFlat" id="Focus"]
+draw_center = false
+border_color = Color(1, 0.88, 0.60, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+
+[sub_resource type="StyleBoxFlat" id="Secondary_normal"]
+bg_color = Color(0.129, 0.247, 0.275, 1)
+border_color = Color(0.286, 0.427, 0.42, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+expand_margin_bottom = -2.0
+content_margin_bottom = 2.0
+content_margin_top = 0.0
+
+[sub_resource type="StyleBoxFlat" id="Secondary_hover"]
+bg_color = Color(0.18, 0.34, 0.37, 1)
+border_color = Color(0.52, 0.71, 0.68, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+expand_margin_bottom = -2.0
+content_margin_bottom = 2.0
+content_margin_top = 0.0
+
+[sub_resource type="StyleBoxTexture" id="Prep_button"]
+texture = ExtResource("button")
+texture_margin_left = 6.0
+content_margin_left = 2.0
+texture_margin_top = 6.0
+content_margin_top = 0.0
+texture_margin_right = 6.0
+content_margin_right = 2.0
+texture_margin_bottom = 6.0
+content_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxTexture" id="Prep_hover"]
+texture = ExtResource("hover")
+texture_margin_left = 6.0
+content_margin_left = 2.0
+texture_margin_top = 6.0
+content_margin_top = 0.0
+texture_margin_right = 6.0
+content_margin_right = 2.0
+texture_margin_bottom = 6.0
+content_margin_bottom = 2.0
+
+[resource]
+PreparationButton/base_type = &"Button"
+PreparationButton/styles/normal = SubResource("Prep_button")
+PreparationButton/styles/hover = SubResource("Prep_hover")
+SecondaryButton/base_type = &"Button"
+SecondaryButton/styles/normal = SubResource("Secondary_normal")
+SecondaryButton/styles/hover = SubResource("Secondary_hover")
+default_font_size = 11
+Button/font_sizes/font_size = 10
+PrimaryButton/base_type = &"Button"
+HaulProgress/base_type = &"ProgressBar"
+Button/styles/normal = SubResource("Box_button")
+Button/styles/hover = SubResource("Box_hover")
+Button/styles/pressed = SubResource("Box_pressed")
+Button/styles/hover_pressed = SubResource("Box_pressed")
+Button/styles/disabled = SubResource("Box_disabled")
+Button/styles/focus = SubResource("Focus")
+Button/colors/font_color = Color(0.93, 0.94, 0.86, 1)
+Button/colors/font_hover_color = Color(0.93, 0.94, 0.86, 1)
+Button/colors/font_pressed_color = Color(0.93, 0.94, 0.86, 1)
+Button/colors/font_hover_pressed_color = Color(0.93, 0.94, 0.86, 1)
+Button/colors/font_focus_color = Color(0.93, 0.94, 0.86, 1)
+Button/colors/font_disabled_color = Color(0.65, 0.73, 0.73, 1)
+PrimaryButton/styles/normal = SubResource("Box_primary")
+PrimaryButton/styles/hover = SubResource("Box_primary_hover")
+PrimaryButton/styles/pressed = SubResource("Box_primary_pressed")
+PrimaryButton/styles/hover_pressed = SubResource("Box_primary_pressed")
+PrimaryButton/styles/disabled = SubResource("Box_disabled")
+PrimaryButton/styles/focus = SubResource("Focus")
+PrimaryButton/colors/font_color = Color(0.10, 0.17, 0.19, 1)
+PrimaryButton/colors/font_hover_color = Color(0.10, 0.17, 0.19, 1)
+PrimaryButton/colors/font_pressed_color = Color(0.10, 0.17, 0.19, 1)
+PrimaryButton/colors/font_hover_pressed_color = Color(0.10, 0.17, 0.19, 1)
+PrimaryButton/colors/font_focus_color = Color(0.10, 0.17, 0.19, 1)
+PrimaryButton/colors/font_disabled_color = Color(0.65, 0.73, 0.73, 1)
+PrimaryButton/font_sizes/font_size = 12
+Panel/styles/panel = SubResource("Box_panel")
+ProgressBar/styles/background = SubResource("Box_track")
+ProgressBar/styles/fill = SubResource("Box_fill")
+HaulProgress/styles/fill = SubResource("Box_progress")
+Label/colors/font_color = Color(0.93, 0.94, 0.86, 1)

@@ -1,0 +1,152 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/lakeside.gd" id="1_lakeside"]
+[ext_resource type="Script" path="res://scenes/lake_effects.gd" id="2_effects"]
+[ext_resource type="PackedScene" path="res://scenes/fishing_interface.tscn" id="3_interface"]
+[ext_resource type="AudioStream" path="res://assets/carefree.mp3" id="4_music"]
+[ext_resource type="AudioStream" path="res://assets/splash.wav" id="5_splash"]
+[ext_resource type="AudioStream" path="res://assets/bite.wav" id="6_bite"]
+[ext_resource type="AudioStream" path="res://assets/catch.wav" id="7_catch"]
+[ext_resource type="Texture2D" path="res://assets/angler.png" id="8_angler"]
+[ext_resource type="Script" path="res://scenes/angler_motion.gd" id="9_motion"]
+[ext_resource type="Script" path="res://scenes/dock.gd" id="10_dock"]
+
+[sub_resource type="CanvasItemMaterial" id="DockLight"]
+light_mode = 1
+
+[node name="Lakeside" type="Node2D"]
+script = ExtResource("1_lakeside")
+
+[node name="WorldLight" type="CanvasModulate" parent="."]
+
+[node name="天空" type="Polygon2D" parent="."]
+color = Color(0.607843, 0.788235, 0.811765, 1)
+polygon = PackedVector2Array(0, 0, 320, 0, 320, 180, 0, 180)
+
+[node name="太阳" type="Polygon2D" parent="."]
+position = Vector2(12, 24)
+color = Color(1.000000, 0.949020, 0.784314, 1)
+polygon = PackedVector2Array(251, 23, 261, 23, 261, 26, 265, 26, 265, 30, 268, 30, 268, 40, 265, 40, 265, 44, 261, 44, 261, 47, 251, 47, 251, 44, 247, 44, 247, 40, 244, 40, 244, 30, 247, 30, 247, 26, 251, 26)
+
+[node name="山脉" type="Polygon2D" parent="."]
+color = Color(0.392157, 0.556863, 0.584314, 1)
+polygon = PackedVector2Array(0, 89, 44, 47, 53, 47, 86, 73, 129, 36, 138, 36, 184, 77, 220, 55, 231, 55, 275, 85, 303, 64, 320, 64, 320, 103, 0, 103)
+
+[node name="远岸" type="Polygon2D" parent="."]
+color = Color(0.258824, 0.431373, 0.427451, 1)
+polygon = PackedVector2Array(0, 88, 20, 88, 20, 82, 39, 82, 39, 77, 55, 77, 55, 82, 75, 82, 75, 87, 105, 87, 105, 82, 125, 82, 125, 78, 146, 78, 146, 82, 162, 82, 162, 88, 186, 88, 186, 85, 203, 85, 203, 81, 229, 81, 229, 86, 257, 86, 257, 90, 279, 90, 279, 86, 297, 86, 297, 81, 320, 81, 320, 106, 0, 106)
+
+[node name="湖面" type="Polygon2D" parent="."]
+color = Color(0.223529, 0.494118, 0.541176, 1)
+polygon = PackedVector2Array(0, 101, 320, 101, 320, 180, 0, 180)
+
+[node name="浅水" type="Polygon2D" parent="."]
+color = Color(0.309804, 0.596078, 0.627451, 1)
+polygon = PackedVector2Array(0, 102, 320, 102, 320, 109, 279, 109, 279, 113, 216, 113, 216, 110, 155, 110, 155, 115, 67, 115, 67, 111, 0, 111)
+
+[node name="远处水纹" type="Polygon2D" parent="."]
+color = Color(0.509804, 0.729412, 0.752941, 1)
+polygon = PackedVector2Array(188, 119, 226, 119, 226, 121, 188, 121)
+
+[node name="右侧水纹" type="Polygon2D" parent="."]
+color = Color(0.509804, 0.729412, 0.752941, 1)
+polygon = PackedVector2Array(240, 132, 277, 132, 277, 134, 240, 134)
+
+[node name="近处水纹" type="Polygon2D" parent="."]
+color = Color(0.419608, 0.670588, 0.701961, 1)
+polygon = PackedVector2Array(154, 148, 199, 148, 199, 150, 154, 150)
+
+[node name="码头左柱" type="Polygon2D" parent="."]
+color = Color(0.223529, 0.286275, 0.325490, 1)
+polygon = PackedVector2Array(81, 150, 87, 150, 87, 171, 81, 171)
+
+[node name="码头右柱" type="Polygon2D" parent="."]
+color = Color(0.223529, 0.286275, 0.325490, 1)
+polygon = PackedVector2Array(107, 150, 113, 150, 113, 172, 107, 172)
+
+[node name="码头侧面" type="Polygon2D" parent="."]
+color = Color(0.407843, 0.301961, 0.282353, 1)
+polygon = PackedVector2Array(35, 150, 121, 150, 121, 157, 35, 157)
+
+[node name="码头木板" type="Polygon2D" parent="."]
+color = Color(0.745098, 0.541176, 0.396078, 1)
+polygon = PackedVector2Array(29, 137, 113, 137, 121, 150, 35, 150)
+
+[node name="木板接缝一" type="Polygon2D" parent="."]
+color = Color(0.529412, 0.376471, 0.309804, 1)
+polygon = PackedVector2Array(65, 137, 67, 137, 73, 150, 71, 150)
+
+[node name="木板接缝二" type="Polygon2D" parent="."]
+color = Color(0.529412, 0.376471, 0.309804, 1)
+polygon = PackedVector2Array(91, 137, 93, 137, 100, 150, 98, 150)
+
+[node name="近岸泥土" type="Polygon2D" parent="."]
+color = Color(0.396078, 0.301961, 0.282353, 1)
+polygon = PackedVector2Array(0, 126, 26, 126, 26, 132, 44, 132, 44, 142, 54, 142, 54, 156, 45, 156, 45, 167, 65, 167, 65, 180, 0, 180)
+
+[node name="近岸草地" type="Polygon2D" parent="."]
+color = Color(0.337255, 0.470588, 0.309804, 1)
+polygon = PackedVector2Array(0, 117, 20, 117, 20, 123, 36, 123, 36, 130, 47, 130, 47, 140, 53, 140, 53, 149, 38, 149, 38, 158, 49, 158, 49, 169, 62, 169, 62, 180, 0, 180)
+
+[node name="草地亮边" type="Polygon2D" parent="."]
+color = Color(0.556863, 0.607843, 0.349020, 1)
+polygon = PackedVector2Array(0, 117, 20, 117, 20, 123, 36, 123, 36, 130, 47, 130, 47, 135, 33, 135, 33, 128, 16, 128, 16, 122, 0, 122)
+
+[node name="LakeEffects" type="Node2D" parent="."]
+script = ExtResource("2_effects")
+
+[node name="Dock" type="Node2D" parent="."]
+position = Vector2(0, 136)
+script = ExtResource("10_dock")
+
+[node name="Light" type="Node2D" parent="Dock"]
+material = SubResource("DockLight")
+
+[node name="AnglerShadow" type="Polygon2D" parent="."]
+color = Color(0.22, 0.18, 0.22, 0.42)
+polygon = PackedVector2Array(69, 141, 74, 139, 88, 139, 93, 141, 90, 143, 72, 143)
+
+[node name="Angler" type="Sprite2D" parent="."]
+position = Vector2(66, 103)
+texture = ExtResource("8_angler")
+centered = false
+hframes = 3
+vframes = 4
+
+[node name="AnglerMotion" type="Node2D" parent="."]
+visible = false
+script = ExtResource("9_motion")
+
+[node name="Bobber" type="Node2D" parent="."]
+visible = false
+position = Vector2(163, 128)
+
+[node name="Ripple" type="Polygon2D" parent="Bobber"]
+color = Color(0.51, 0.73, 0.75, 1)
+polygon = PackedVector2Array(-9, 2, -5, 2, -5, 3, 5, 3, 5, 2, 9, 2, 9, 4, 5, 4, 5, 5, -5, 5, -5, 4, -9, 4)
+
+[node name="Body" type="Polygon2D" parent="Bobber"]
+color = Color(1, 0.949, 0.784, 1)
+polygon = PackedVector2Array(-3, -3, 3, -3, 3, 1, 2, 1, 2, 2, -2, 2, -2, 1, -3, 1)
+
+[node name="Tip" type="Polygon2D" parent="Bobber"]
+color = Color(0.83, 0.29, 0.26, 1)
+polygon = PackedVector2Array(-2, -7, 2, -7, 2, -6, 3, -6, 3, -3, -3, -3, -3, -6, -2, -6)
+
+[node name="Interface" parent="." instance=ExtResource("3_interface")]
+
+[node name="Music" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4_music")
+volume_db = -14.0
+
+[node name="CastSound" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("5_splash")
+volume_db = -9.0
+
+[node name="BiteSound" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("6_bite")
+volume_db = -8.0
+
+[node name="CatchSound" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("7_catch")
+volume_db = -9.0
